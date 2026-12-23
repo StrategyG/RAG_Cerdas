@@ -11,3 +11,12 @@ data/pdfs/*
 !data/pdfs/.gitkeep
 eval_results/
 *.log
+
+# Secrets (standardisasi StrategyG 23 Des 2026 — pola lama dipertahankan)
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+token*.json
+secrets/
