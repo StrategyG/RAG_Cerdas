@@ -1,5 +1,13 @@
 # IM19 — Intelligent Mind 19
 
+> **Status (23 Dec 2026): reference / dormant pilot — not production-ready.**
+> Part of the [StrategyG](https://github.com/StrategyG) repository family.
+> This repository is kept as a reference pilot; the canonical shared
+> knowledge store decision lives with RusaAi (`rusa_knowledge`). Do not
+> deploy or publish from this repository without an explicit owner
+> decision. No license file is present, so no usage rights are granted
+> by the repository being public.
+
 Institutional RAG and Autonomous Knowledge Intelligence pilot. **Not production-ready.**
 
 The new `im19` package supports incremental read-only Dropbox discovery, versioned PDF/EPUB processing, selective PDF OCR, structured knowledge extraction, five logical local-AI review roles, a private PostgreSQL/pgvector schema, fenced worker jobs and citation-safe hybrid retrieval. Publication remains under separate human approval while quality/risk benchmarks are uncalibrated. The legacy `rag_pipeline.py` path remains available.
